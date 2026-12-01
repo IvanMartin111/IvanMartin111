@@ -5,22 +5,24 @@
 <line class="grid" x1="30" y1="145.0" x2="690" y2="145.0"/>
 <line class="grid" x1="30" y1="111.5" x2="690" y2="111.5"/>
 <line class="grid" x1="30" y1="78.0" x2="690" y2="78.0"/>
-<text class="month" x="57.5" y="174" text-anchor="middle">Dec 25</text>
-<text class="month" x="112.5" y="174" text-anchor="middle">Jan 26</text>
-<text class="month" x="167.5" y="174" text-anchor="middle">Feb 26</text>
-<text class="month" x="222.5" y="174" text-anchor="middle">Mar 26</text>
-<text class="month" x="277.5" y="174" text-anchor="middle">Apr 26</text>
-<text class="month" x="332.5" y="174" text-anchor="middle">May 26</text>
-<text class="month" x="387.5" y="174" text-anchor="middle">Jun 26</text>
-<text class="month" x="442.5" y="174" text-anchor="middle">Jul 26</text>
+<text class="month" x="57.5" y="174" text-anchor="middle">Jan 26</text>
+<text class="month" x="112.5" y="174" text-anchor="middle">Feb 26</text>
+<text class="month" x="167.5" y="174" text-anchor="middle">Mar 26</text>
+<text class="month" x="222.5" y="174" text-anchor="middle">Apr 26</text>
+<text class="month" x="277.5" y="174" text-anchor="middle">May 26</text>
+<text class="month" x="332.5" y="174" text-anchor="middle">Jun 26</text>
+<text class="month" x="387.5" y="174" text-anchor="middle">Jul 26</text>
+<rect class="bar" x="428.0" y="133.4" width="29.0" height="11.6" rx="2"/>
+<text class="value" x="442.5" y="128.4" text-anchor="middle">5</text>
+<text class="month" x="442.5" y="174" text-anchor="middle">Aug 26</text>
 <rect class="bar" x="483.0" y="133.4" width="29.0" height="11.6" rx="2"/>
 <text class="value" x="497.5" y="128.4" text-anchor="middle">5</text>
-<text class="month" x="497.5" y="174" text-anchor="middle">Aug 26</text>
-<rect class="bar" x="538.0" y="133.4" width="29.0" height="11.6" rx="2"/>
-<text class="value" x="552.5" y="128.4" text-anchor="middle">5</text>
-<text class="month" x="552.5" y="174" text-anchor="middle">Sep 26</text>
-<text class="month" x="607.5" y="174" text-anchor="middle">Oct 26</text>
-<rect class="bar" x="648.0" y="78.0" width="29.0" height="67.0" rx="2"/>
-<text class="value" x="662.5" y="73.0" text-anchor="middle">29</text>
-<text class="month" x="662.5" y="174" text-anchor="middle">Nov 26</text>
+<text class="month" x="497.5" y="174" text-anchor="middle">Sep 26</text>
+<text class="month" x="552.5" y="174" text-anchor="middle">Oct 26</text>
+<rect class="bar" x="593.0" y="78.0" width="29.0" height="67.0" rx="2"/>
+<text class="value" x="607.5" y="73.0" text-anchor="middle">29</text>
+<text class="month" x="607.5" y="174" text-anchor="middle">Nov 26</text>
+<rect class="bar" x="648.0" y="138.1" width="29.0" height="6.9" rx="2"/>
+<text class="value" x="662.5" y="133.1" text-anchor="middle">3</text>
+<text class="month" x="662.5" y="174" text-anchor="middle">Dec 26</text>
 </svg>
