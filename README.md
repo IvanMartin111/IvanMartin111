@@ -44,6 +44,8 @@
 
 ### Journal articles
 
+- 2026 - **AbRaCD: Fast sampling-based prediction of antibody CDR loops** - Martín-Hernández I, Chacón P, López-Blanco JR - *`Bioinformatics Advances`*, : vbag361. · [🔗](https://doi.org/10.1093/bioadv/vbag361 "Open DOI")
+
 - 2023 - **Predicting protein stability changes upon mutation using a simple orientational potential** - Martín-Hernández I, Dehouck Y, Bastolla U, López-Blanco JR, Chacón P - *`Bioinformatics`*, 39(1): btad011. [📄](./documents/publications/KORPM.pdf "Open local PDF") · [🔗](https://doi.org/10.1093/bioinformatics/btad011 "Open DOI")
 
 - 2022 - **Gene overlapping as a modulator of begomovirus evolution** - Martín-Hernández I, Pagán I - *`Microorganisms`*, 10(2): 366. [📄](./documents/publications/GeneOverlaping.pdf "Open local PDF") · [🔗](https://doi.org/10.3390/microorganisms10020366 "Open DOI")
@@ -53,10 +55,6 @@
 ### Other research output
 
 - 2020 - **Training in the EOSC** - Grootveld M, Leenarts E, von Stein I, et al. Workshop report. [🔗](https://doi.org/10.5281/zenodo.3894370 "Open DOI")
-
-### Manuscript submitted
-
-- 2026 - **AbRaCD: Fast sampling-based prediction of antibody CDR loops** - Martín-Hernández I, Chacón P, López-Blanco JR - *`Bioinformatics Advances`*. Submitted.
 
 ### Conferences & posters
 
